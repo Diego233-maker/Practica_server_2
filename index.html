@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <title>API REST con Node.js</title>
+        <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+            <h1>Registro de Alumnos</h1>
+            <form  class="col-md-8 col-lg-7 mx-auto p-4 p-md-5 border rounded-3 bg-light" onsubmit="registrarAlumno()"id="FormAlumno">
+                <input type="text" id="nombre" placeholder="Nombre" required>
+                <button type="submit">Registrar</button>
+            </form>
+            <h2>Lista de Alumnos</h2>
+            <ul   class="col-md-8 col-lg-7 mx-auto p-4 p-md-5 border rounded-3 bg-light" id="ListaAlumnos"></ul>
+            <script src="script.js"></script>
+        </body>
+</html>
